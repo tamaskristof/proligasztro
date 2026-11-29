@@ -132,4 +132,14 @@ export const polls = [
       { label: 'Sehogy, a radiátoron langyosodik', votes: 158 },
     ],
   },
+  {
+    name: 'csaladirecept',
+    question: 'Mitől lesz egy recept ősi családi recept?',
+    options: [
+      { label: 'Nagymama főzte, ősidők óta', votes: 163 },
+      { label: 'Kedd óta így csinálom', votes: 384 },
+      { label: 'Ha ® van a nevén', votes: 271 },
+      { label: 'Ha senki sem emlékszik, honnan van', votes: 205 },
+    ],
+  },
 ];
