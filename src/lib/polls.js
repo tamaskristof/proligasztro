@@ -142,4 +142,14 @@ export const polls = [
       { label: 'Ha senki sem emlékszik, honnan van', votes: 205 },
     ],
   },
+  {
+    name: 'panir',
+    question: 'Mibe forgassuk a rántott húst?',
+    options: [
+      { label: 'Zsemlemorzsába, ahogy illik', votes: 152 },
+      { label: 'Cukros kukoricapehelybe', votes: 371 },
+      { label: 'Összetört sósrudacskába', votes: 208 },
+      { label: 'Abba, ami épp a szekrényben van', votes: 244 },
+    ],
+  },
 ];
