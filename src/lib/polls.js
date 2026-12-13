@@ -152,4 +152,14 @@ export const polls = [
       { label: 'Abba, ami épp a szekrényben van', votes: 244 },
     ],
   },
+  {
+    name: 'paprikaskrumpli',
+    question: 'Mi legyen a paprikás krumpliban krumpli helyett?',
+    options: [
+      { label: 'Krumpli, ahogy illik', votes: 133 },
+      { label: 'Instant püré, egy zacskó', votes: 342 },
+      { label: 'Sós chips, összetörve', votes: 219 },
+      { label: 'Tegnapi sült krumpli', votes: 187 },
+    ],
+  },
 ];
