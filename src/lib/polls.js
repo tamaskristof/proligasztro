@@ -162,4 +162,14 @@ export const polls = [
       { label: 'Tegnapi sült krumpli', votes: 187 },
     ],
   },
+  {
+    name: 'mosogatogep',
+    question: 'Melyik konyhai gép főz a legszebben?',
+    options: [
+      { label: 'A tűzhely, ahogy illik', votes: 128 },
+      { label: 'A mosogatógép, öko programon', votes: 367 },
+      { label: 'A kenyérpirító, oldalra fektetve', votes: 214 },
+      { label: 'A radiátor, egy éjszaka alatt', votes: 241 },
+    ],
+  },
 ];
