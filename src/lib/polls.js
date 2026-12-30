@@ -182,4 +182,14 @@ export const polls = [
       { label: 'Sehogy, hidegen, a pultról', votes: 168 },
     ],
   },
+  {
+    name: 'randi',
+    question: 'Mit főzöl az első randira?',
+    options: [
+      { label: 'Húslevest, lábasban, ahogy illik', votes: 132 },
+      { label: 'Levest a kotyogósban, két csészébe', votes: 371 },
+      { label: 'Bögrés pörköltet a mikróban', votes: 218 },
+      { label: 'Semmit, Ödön blogját olvassuk fel egymásnak', votes: 187 },
+    ],
+  },
 ];
