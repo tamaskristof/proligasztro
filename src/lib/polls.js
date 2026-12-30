@@ -172,4 +172,14 @@ export const polls = [
       { label: 'A radiátor, egy éjszaka alatt', votes: 241 },
     ],
   },
+  {
+    name: 'szilveszter',
+    question: 'Miben főzöd a szilveszteri virslit?',
+    options: [
+      { label: 'Vízben, ahogy illik', votes: 117 },
+      { label: 'Pezsgőben, a mikróban', votes: 384 },
+      { label: 'A vízforralóban, a forralt bor után', votes: 229 },
+      { label: 'Sehogy, hidegen, a pultról', votes: 168 },
+    ],
+  },
 ];
